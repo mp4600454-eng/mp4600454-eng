@@ -8,7 +8,7 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+profile!;Passionate+about+Software+Development;Building+Real-World+Projects;Learning+and+Growing+Every+Day" alt="Typing Animation">
 
-<br>
+<br><br>
 
 <img src="https://komarev.com/ghpvc/?username=mp4600454-eng&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile Views">
 
@@ -18,20 +18,29 @@
 
 ---
 
-## 🌷 About Me
+## 🌷 A Little About Me
 
-### Hey! Glad you're here! 💕
+### Hey there! I'm Megha Patil 👋💕
 
-- 🎓 Pursuing **Bachelor of Engineering in Computer Science and Engineering** at **BMS Institute of Technology and Management, Bengaluru**.
-- 📚 Academic Performance: **9.65 CGPA**
-- 💻 Passionate about **Software Development and Problem-Solving**.
-- 🌱 Currently learning **Git, GitHub, and Software Development Technologies**.
-- 🚀 Exploring practical applications of technology through real-world projects.
-- 💡 Interested in building efficient, useful, and user-friendly applications.
-- 🎯 Aspiring to become a **Software Engineer**.
-- 🤝 Open to learning, collaboration, and internship opportunities.
+I'm a curious and enthusiastic **Computer Science Engineering undergraduate** who loves exploring technology, solving problems, and turning creative ideas into real-world applications. ✨
 
-> 🌸 *"Dream big, code beautifully, and keep growing!"*
+- 🎓 **Education:** B.E. in Computer Science & Engineering at BMS Institute of Technology and Management, Bengaluru.
+- 💻 **Passion:** Software Development, Web Development & Problem-Solving.
+- 🌱 **Currently Exploring:** New technologies, development tools, and practical programming skills.
+- 🚀 **What I Love:** Building meaningful projects that solve real-world problems.
+- 💡 **My Mindset:** Learn, experiment, improve, and never stop growing!
+- 🎯 **Career Goal:** Becoming a skilled Software Engineer.
+- 🤝 **Let's Collaborate:** Always happy to connect, share ideas, and learn together!
+
+<div align="center">
+
+### 💗 A Little Reminder
+
+*"Every great developer was once a beginner who never stopped learning."* 🌸
+
+✨ **Code • Create • Learn • Grow** ✨
+
+</div>
 
 ---
 
@@ -39,17 +48,31 @@
 
 <div align="center">
 
-### Programming Languages
+### 🌸 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=java,php" alt="Programming Languages">
+<img src="https://skillicons.dev/icons?i=cpp,python,java,js,php&theme=dark" alt="Programming Languages">
 
-### Database
+<br><br>
 
-<img src="https://skillicons.dev/icons?i=mysql" alt="Database">
+### 🎨 Frontend Development
 
-### Development Tools
+<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Frontend Development">
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development Tools">
+<br><br>
+
+### 🗄️ Database
+
+<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database">
+
+<br><br>
+
+### 🛠️ Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development Tools">
+
+<br><br>
+
+💗 *Always learning, always building, always growing!*
 
 </div>
 
@@ -63,7 +86,7 @@ A GIS-based solution designed to optimize waste collection routes for urban muni
 
 **Technology:** Java
 
-🔗 https://github.com/mp4600454-eng/gis-based-smart-waste-optimization
+🔗 [View Project](https://github.com/mp4600454-eng/gis-based-smart-waste-optimization)
 
 ### 🌾 Farm Management System
 
@@ -71,29 +94,13 @@ A web-based Farm Management System developed using PHP and MySQL.
 
 **Technologies:** PHP, MySQL
 
-🔗 https://github.com/mp4600454-eng/Farm-Management-System
-
----
-
-## 🏆 Achievements & Certifications
-
-- 🥇 **Top 1% Performer** in NPTEL Human-Computer Interaction.
-- 🎓 **CGPA: 9.65**
-- 📜 **Design & Implementation of Human-Computer Interfaces** – NPTEL
-- 🤖 **Introduction to Generative AI** – IBM SkillsBuild
-- 📚 **Computer Teacher Training Course (CTTC)**
+🔗 [View Project](https://github.com/mp4600454-eng/Farm-Management-System)
 
 ---
 
 ## 📊 GitHub Statistics
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mp4600454-eng&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="GitHub Statistics">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mp4600454-eng&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Most Used Languages">
-
-<br><br>
 
 <img width="75%" src="https://streak-stats.demolab.com?user=mp4600454-eng&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub Streak">
 
@@ -117,7 +124,7 @@ A web-based Farm Management System developed using PHP and MySQL.
 
 I'm always excited to connect with fellow developers, exchange ideas, and collaborate on interesting projects! 💗
 
-<br>
+<br><br>
 
 <a href="https://www.linkedin.com/in/megha-patil-3641a7341/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
