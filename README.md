@@ -1,16 +1,146 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**mp4600454-eng/mp4600454-eng** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=180&section=header&text=Megha%20Patil&fontSize=45&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Computer%20Science%20Engineering%20Student&descAlignY=58&descSize=17" alt="Megha Patil Banner">
 
-Here are some ideas to get you started:
+# Hey there, I'm Megha Patil! 👋
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 💗 CSE Undergraduate | Aspiring Software Engineer | Lifelong Learner
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+profile!;Passionate+about+Software+Development;Building+Real-World+Projects;Learning+and+Growing+Every+Day" alt="Typing Animation">
+
+<br>
+
+<img src="https://komarev.com/ghpvc/?username=mp4600454-eng&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile Views">
+
+<img src="https://img.shields.io/github/followers/mp4600454-eng?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27" alt="Followers">
+
+</div>
+
+---
+
+## 🌷 About Me
+
+### Hey! Glad you're here! 💕
+
+- 🎓 Pursuing **Bachelor of Engineering in Computer Science and Engineering** at **BMS Institute of Technology and Management, Bengaluru**.
+- 📚 Academic Performance: **9.65 CGPA**
+- 💻 Passionate about **Software Development and Problem-Solving**.
+- 🌱 Currently learning **Git, GitHub, and Software Development Technologies**.
+- 🚀 Exploring practical applications of technology through real-world projects.
+- 💡 Interested in building efficient, useful, and user-friendly applications.
+- 🎯 Aspiring to become a **Software Engineer**.
+- 🤝 Open to learning, collaboration, and internship opportunities.
+
+> 🌸 *"Dream big, code beautifully, and keep growing!"*
+
+---
+
+## 💻 Tech Stack & Tools
+
+<div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=java,php" alt="Programming Languages">
+
+### Database
+
+<img src="https://skillicons.dev/icons?i=mysql" alt="Database">
+
+### Development Tools
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Development Tools">
+
+</div>
+
+---
+
+## 🚀 Featured Projects
+
+### 🗺️ GIS-Based Smart Waste Collection Route Optimization
+
+A GIS-based solution designed to optimize waste collection routes for urban municipalities, with the goal of reducing travel distance, collection time, and fuel consumption.
+
+**Technology:** Java
+
+🔗 https://github.com/mp4600454-eng/gis-based-smart-waste-optimization
+
+### 🌾 Farm Management System
+
+A web-based Farm Management System developed using PHP and MySQL.
+
+**Technologies:** PHP, MySQL
+
+🔗 https://github.com/mp4600454-eng/Farm-Management-System
+
+---
+
+## 🏆 Achievements & Certifications
+
+- 🥇 **Top 1% Performer** in NPTEL Human-Computer Interaction.
+- 🎓 **CGPA: 9.65**
+- 📜 **Design & Implementation of Human-Computer Interfaces** – NPTEL
+- 🤖 **Introduction to Generative AI** – IBM SkillsBuild
+- 📚 **Computer Teacher Training Course (CTTC)**
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=mp4600454-eng&show_icons=true&hide_border=true&bg_color=0D1117&title_color=EF93C4&icon_color=FF69B4&text_color=F8BBD0" alt="GitHub Statistics">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mp4600454-eng&layout=compact&hide_border=true&bg_color=0D1117&title_color=EF93C4&text_color=F8BBD0" alt="Most Used Languages">
+
+<br><br>
+
+<img width="75%" src="https://streak-stats.demolab.com?user=mp4600454-eng&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub Streak">
+
+</div>
+
+---
+
+## 🌸 Contribution Activity
+
+<div align="center">
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mp4600454-eng&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Contribution Activity">
+
+</div>
+
+---
+
+## 🤝 Let's Connect!
+
+<div align="center">
+
+I'm always excited to connect with fellow developers, exchange ideas, and collaborate on interesting projects! 💗
+
+<br>
+
+<a href="https://www.linkedin.com/in/megha-patil-3641a7341/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+
+<a href="https://github.com/mp4600454-eng">
+  <img src="https://img.shields.io/badge/GitHub-Follow-F8BBD0?style=for-the-badge&logo=github&logoColor=black" alt="GitHub">
+</a>
+
+<br><br>
+
+### 💌 Open to Internship Opportunities, Collaborations & New Connections!
+
+</div>
+
+---
+
+<div align="center">
+
+### 🌷 Thanks for Visiting My Profile! 🌷
+
+**Made with 💗 and a little bit of code.**
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=120&section=footer" alt="Pink Waving Footer">
+
+</div>
