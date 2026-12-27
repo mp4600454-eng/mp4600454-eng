@@ -19,8 +19,11 @@
 ---
 
 ## 🌷 A Little About Me
+
 <div align="center">
-  <img src="profile.jpg" width="200" alt="Megha Patil" style="border-radius:50%;">
+
+<img src="profile.jpg" width="250" alt="Megha Patil">
+
 </div>
 
 ### Hey there! I'm Megha Patil 👋💕
@@ -34,16 +37,6 @@ I'm a curious and enthusiastic **Computer Science Engineering undergraduate** wh
 - 💡 **My Mindset:** Learn, experiment, improve, and never stop growing!
 - 🎯 **Career Goal:** Becoming a skilled Software Engineer.
 - 🤝 **Let's Collaborate:** Always happy to connect, share ideas, and learn together!
-
-<div align="center">
-
-### 💗 A Little Reminder
-
-*"Every great developer was once a beginner who never stopped learning."* 🌸
-
-✨ **Code • Create • Learn • Grow** ✨
-
-</div>
 
 ---
 
