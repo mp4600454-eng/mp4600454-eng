@@ -22,11 +22,11 @@
 
 <div align="center">
 
-<img src="profile.jpg" width="250" alt="Megha Patil">
+<img src="profile.jpg" width="230" alt="Megha Patil">
 
 </div>
 
-### Hey there! I'm Megha Patil 👋💕
+<br>
 
 I'm a curious and enthusiastic **Computer Science Engineering undergraduate** who loves exploring technology, solving problems, and turning creative ideas into real-world applications. ✨
 
@@ -46,29 +46,33 @@ I'm a curious and enthusiastic **Computer Science Engineering undergraduate** wh
 
 ### 🌸 Programming Languages
 
-<img src="https://skillicons.dev/icons?i=cpp,python,java,js,php&theme=dark" alt="Programming Languages">
+<img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
+<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+<img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP">
 
 <br><br>
 
 ### 🎨 Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="Frontend Development">
+<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
+<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3">
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
 
 <br><br>
 
 ### 🗄️ Database
 
-<img src="https://skillicons.dev/icons?i=mysql&theme=dark" alt="Database">
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
 
 <br><br>
 
 ### 🛠️ Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" alt="Development Tools">
-
-<br><br>
-
-💗 *Always learning, always building, always growing!*
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code">
 
 </div>
 
@@ -82,7 +86,9 @@ A GIS-based solution designed to optimize waste collection routes for urban muni
 
 **Technology:** Java
 
-🔗 https://github.com/mp4600454-eng/gis-based-smart-waste-optimization
+🔗 [View Project](https://github.com/mp4600454-eng/gis-based-smart-waste-optimization)
+
+<br>
 
 ### 🌾 Farm Management System
 
@@ -90,7 +96,7 @@ A web-based Farm Management System developed using PHP and MySQL.
 
 **Technologies:** PHP, MySQL
 
-🔗 https://github.com/mp4600454-eng/Farm-Management-System
+🔗 [View Project](https://github.com/mp4600454-eng/Farm-Management-System)
 
 ---
 
