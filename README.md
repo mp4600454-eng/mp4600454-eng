@@ -86,7 +86,7 @@ A GIS-based solution designed to optimize waste collection routes for urban muni
 
 **Technology:** Java
 
-🔗 [View Project](https://github.com/mp4600454-eng/gis-based-smart-waste-optimization)
+🔗 https://github.com/mp4600454-eng/gis-based-smart-waste-optimization
 
 ### 🌾 Farm Management System
 
@@ -94,27 +94,7 @@ A web-based Farm Management System developed using PHP and MySQL.
 
 **Technologies:** PHP, MySQL
 
-🔗 [View Project](https://github.com/mp4600454-eng/Farm-Management-System)
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="75%" src="https://streak-stats.demolab.com?user=mp4600454-eng&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=F8BBD0&sideLabels=EF93C4&dates=F8BBD0&currStreakNum=FF69B4&sideNums=FF69B4" alt="GitHub Streak">
-
-</div>
-
----
-
-## 🌸 Contribution Activity
-
-<div align="center">
-
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=mp4600454-eng&bg_color=0D1117&color=F8BBD0&line=EF93C4&point=FF69B4&area=true&area_color=EF93C4&hide_border=true&custom_title=My%20Contribution%20Journey" alt="Contribution Activity">
-
-</div>
+🔗 https://github.com/mp4600454-eng/Farm-Management-System
 
 ---
 
