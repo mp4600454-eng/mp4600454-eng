@@ -5,9 +5,6 @@
 ### 💗 CSE Undergraduate | Aspiring Software Engineer | Lifelong Learner
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=550&lines=Welcome+to+my+GitHub+profile!;Passionate+about+Software+Development;Building+Real-World+Projects;Learning+and+Growing+Every+Day" alt="Typing Animation">
-
-<img src="https://komarev.com/ghpvc/?username=mp4600454-eng&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile Views">
-<img src="https://img.shields.io/github/followers/mp4600454-eng?label=Followers&style=for-the-badge&color=EF93C4&labelColor=1A1B27" alt="Followers">
 </div>
 
 ---
@@ -62,14 +59,14 @@ A GIS-based solution designed to optimize waste collection routes for urban muni
 
 **Technology:** Java
 
-🔗 [View Project](https://github.com/mp4600454-eng/gis-based-smart-waste-optimization)
+🔗 https://github.com/mp4600454-eng/gis-based-smart-waste-optimization
 
 ### 🌾 Farm Management System
 A web-based Farm Management System developed using PHP and MySQL.
 
 **Technologies:** PHP, MySQL
 
-🔗 [View Project](https://github.com/mp4600454-eng/Farm-Management-System)
+🔗 https://github.com/mp4600454-eng/Farm-Management-System
 
 ---
 
