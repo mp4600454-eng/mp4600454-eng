@@ -22,6 +22,7 @@
 <div align="center">
   <img src="profile.jpg" width="200" alt="Megha Patil" style="border-radius:50%;">
 </div>
+
 ### Hey there! I'm Megha Patil 👋💕
 
 I'm a curious and enthusiastic **Computer Science Engineering undergraduate** who loves exploring technology, solving problems, and turning creative ideas into real-world applications. ✨
